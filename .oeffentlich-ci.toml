@@ -1,0 +1,29 @@
+# The files of the mod folder, taken from the commit, and the DLL the build adds. Written by a script; please do not edit.
+dateien = [
+    "About/About.xml",
+    "About/Preview.png",
+    "CHANGELOG.md",
+    "Common/Defs/KeyBindingCategoryDefs/KeyBindingCategories.xml",
+    "Common/Defs/KeyBindingDefs/KeyBindings.xml",
+    "LICENSES/0BSD.txt",
+    "LICENSES/CC0-1.0.txt",
+    "Languages/English/Keyed/PeacetimePace.xml",
+    "LoadFolders.xml",
+    "README.md",
+    "Textures/PeacetimePace/Toggle.png",
+]
+
+[[assemblies]]
+name = "PeacetimePace"
+ausgang = "Source/obj/Release/net10.0/PeacetimePace.dll"
+ziel = "1.7/Assemblies/PeacetimePace.dll"
+
+[[pakete]]
+name = "PeacetimePace"
+version = "2.0.0"
+lizenz = "0BSD"
+
+[[pakete]]
+name = "PeacetimePace-Material"
+version = "2.0.0"
+lizenz = "CC0-1.0"

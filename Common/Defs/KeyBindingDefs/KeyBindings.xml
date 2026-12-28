@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- defName kept from the mod's original release: KeyPrefs.xml stores bindings by defName, so
+       renaming it would silently drop the player's chosen key. -->
+  <KeyBindingDef>
+    <defName>MUR_ToggleBoost</defName>
+    <category>MUR_OOCSpeedBoost</category>
+    <label>Toggle Peacetime Pace</label>
+    <defaultKeyCodeA>Alpha5</defaultKeyCodeA>
+  </KeyBindingDef>
+</Defs>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Mod settings page -->
+  <PeacetimePace.Options.PageTitle>Peacetime Pace</PeacetimePace.Options.PageTitle>
+  <PeacetimePace.Options.SectionSpeed>Speed</PeacetimePace.Options.SectionSpeed>
+  <PeacetimePace.Options.SectionThreats>When to pause the boost</PeacetimePace.Options.SectionThreats>
+  <PeacetimePace.Options.SectionControls>Button and re-enabling</PeacetimePace.Options.SectionControls>
+  <PeacetimePace.Options.SectionTiming>Timing and diagnostics</PeacetimePace.Options.SectionTiming>
+  <PeacetimePace.Options.WalkMultiplier>Walking pace on a quiet map: {0} times normal</PeacetimePace.Options.WalkMultiplier>
+  <PeacetimePace.Options.ShortenWaits>Shorten rope and mount waits to match</PeacetimePace.Options.ShortenWaits>
+  <PeacetimePace.Options.ShortenWaitsTip>Cuts the fixed pauses that only pace a walk: tying a rope, a led animal catching up, the wait at the pen, and talking to a mount with Giddy-Up. Building, crafting and other work keep their full time.</PeacetimePace.Options.ShortenWaitsTip>
+  <PeacetimePace.Options.FriendlyVisitors>Speed up guests of friendly factions too</PeacetimePace.Options.FriendlyVisitors>
+  <PeacetimePace.Options.FriendlyVisitorsTip>Pawns of other factions are sped up as well while neither they nor their faction is hostile to you.</PeacetimePace.Options.FriendlyVisitorsTip>
+  <PeacetimePace.Options.DraftedIsThreat>A drafted colonist puts its map on alert</PeacetimePace.Options.DraftedIsThreat>
+  <PeacetimePace.Options.DormantIsThreat>Sleeping enemies count (mech clusters, dormant garrisons)</PeacetimePace.Options.DormantIsThreat>
+  <PeacetimePace.Options.LoneInsectIsThreat>Insects far from any hive count</PeacetimePace.Options.LoneInsectIsThreat>
+  <PeacetimePace.Options.SkipFogged>Leave out enemies under fog</PeacetimePace.Options.SkipFogged>
+  <PeacetimePace.Options.SkipFoggedTip>Enemies on cells you cannot see yet, for example inside sealed ruins, do not stop the speed-up until the fog lifts.</PeacetimePace.Options.SkipFoggedTip>
+  <PeacetimePace.Options.ShowButton>Show the on/off button beside the play settings</PeacetimePace.Options.ShowButton>
+  <PeacetimePace.Options.ReenableByHand>After a fight, wait for me to switch it back on</PeacetimePace.Options.ReenableByHand>
+  <PeacetimePace.Options.ThreatCheckTicks>Re-check a map for threats every {0} ticks</PeacetimePace.Options.ThreatCheckTicks>
+  <PeacetimePace.Options.HeartbeatTicks>While paused, check maps every {0}/60 s of real time</PeacetimePace.Options.HeartbeatTicks>
+  <PeacetimePace.Options.LogDetails>Write details to the log</PeacetimePace.Options.LogDetails>
+  <PeacetimePace.Options.LogDetailsTip>Logs a line when the saved state changes or a map turns safe or unsafe.</PeacetimePace.Options.LogDetailsTip>
+
+  <!-- Button tooltip -->
+  <PeacetimePace.Reason.PatchInactive>Peacetime Pace is off because a required patch is inactive.</PeacetimePace.Reason.PatchInactive>
+  <PeacetimePace.Reason.MultiplierOne>Nothing is boosted at normal pace.</PeacetimePace.Reason.MultiplierOne>
+  <PeacetimePace.Reason.ThreatHere>A threat on this map has paused the boost.</PeacetimePace.Reason.ThreatHere>
+  <PeacetimePace.Reason.ForcedSlowdown>The game is forcing normal speed.</PeacetimePace.Reason.ForcedSlowdown>
+  <PeacetimePace.Reason.UserState>Peacetime Pace is off until you switch it back on.</PeacetimePace.Reason.UserState>
+  <PeacetimePace.Reason.DraftedHere>A drafted colonist has paused the boost on this map.</PeacetimePace.Reason.DraftedHere>
+  <PeacetimePace.Reason.NotEvaluatedHere>The boost is paused while threats on this map are unknown.</PeacetimePace.Reason.NotEvaluatedHere>
+  <PeacetimePace.Reason.FightElsewhere>A threat on another map has paused the boost everywhere.</PeacetimePace.Reason.FightElsewhere>
+  <PeacetimePace.Reason.OtherMapNotEvaluated>The boost is paused while threats on another map are unknown.</PeacetimePace.Reason.OtherMapNotEvaluated>
+  <PeacetimePace.Reason.Pending>Peacetime Pace is waiting for you to switch it back on.</PeacetimePace.Reason.Pending>
+  <PeacetimePace.Reason.NoPawnHere>There are no pawns to speed up here.</PeacetimePace.Reason.NoPawnHere>
+  <PeacetimePace.Reason.On>Peacetime Pace is speeding up this map.</PeacetimePace.Reason.On>
+  <PeacetimePace.Status.Waiting>Peacetime Pace is waiting for its first check.</PeacetimePace.Status.Waiting>
+  <PeacetimePace.Status.Unavailable>Peacetime Pace is off: the last check failed.</PeacetimePace.Status.Unavailable>
+  <PeacetimePace.Status.Factor>Pace factor: {0}</PeacetimePace.Status.Factor>
+  <PeacetimePace.Status.Checked>Map {1} looked at {0} ticks ago</PeacetimePace.Status.Checked>
+  <PeacetimePace.Status.Counts>Hostile targets: {0}, hostile groups: {1}, other aggressive pawns: {2}</PeacetimePace.Status.Counts>
+  <PeacetimePace.Status.CountsUnread>Threats could not be read, so this map counts as not safe</PeacetimePace.Status.CountsUnread>
+  <PeacetimePace.Status.Cause>Held back by: {0}</PeacetimePace.Status.Cause>
+  <PeacetimePace.Status.Key>Shortcut: {0}</PeacetimePace.Status.Key>
+  <PeacetimePace.Status.NoKey>no key assigned</PeacetimePace.Status.NoKey>
+
+  <!-- Saved-state labels (the prefix is fixed) -->
+  <OOC.DisableSource.None>nothing</OOC.DisableSource.None>
+  <OOC.DisableSource.ForcedSpeed>legacy slowdown, cleared on load</OOC.DisableSource.ForcedSpeed>
+  <OOC.DisableSource.CombatDetected>a threat was spotted</OOC.DisableSource.CombatDetected>
+  <OOC.DisableSource.UserManual>you switched it off</OOC.DisableSource.UserManual>
+  <OOC.DisableSource.CombatStarted>legacy manual hold</OOC.DisableSource.CombatStarted>
+
+  <!-- Messages -->
+  <PeacetimePace.Message.ButtonMissing>The Peacetime Pace button is unavailable. The speed-up still works.</PeacetimePace.Message.ButtonMissing>
+  <PeacetimePace.Message.On>Peacetime Pace switched on.</PeacetimePace.Message.On>
+  <PeacetimePace.Message.Off>Peacetime Pace switched off.</PeacetimePace.Message.Off>
+  <PeacetimePace.Message.StayOff>Peacetime Pace is off, and it stays off after the fight until you switch it back on.</PeacetimePace.Message.StayOff>
+  <PeacetimePace.Message.Pending>Peacetime Pace stays off for now: not every map is known to be safe. Switch it back on when they are.</PeacetimePace.Message.Pending>
+
+</LanguageData>

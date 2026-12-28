@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <KeyBindingCategoryDef>
+    <defName>MUR_OOCSpeedBoost</defName>
+    <label>Peacetime Pace</label>
+    <description>Key binding for switching the Peacetime Pace speed boost on and off.</description>
+  </KeyBindingCategoryDef>
+</Defs>

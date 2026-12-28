@@ -1,0 +1,50 @@
+Your colonists, colony mechs and colony animals walk several times faster while their map is safe. As soon as the mod finds a threat on a map, everyone there walks at normal speed again. Only walking is faster; work, combat and aiming keep their normal time.
+
+Requires Harmony, loaded before this mod. RimWorld 1.7 only. No DLC is needed.
+
+WHAT GETS FASTER
+- Each step takes a fraction of its normal time: 1/8 by default, adjustable from normal speed to 1/20.
+- The short waits that only pace a walk shrink to match: tying a rope, a led animal catching up, the wait at the pen, and with Giddy-Up 2 the talk to a mount before riding.
+- Sped up: your colonists, mechs and animals and, by default, guests, traders and others who are not hostile to you.
+- Not sped up: hostile pawns, wild animals and other pawns without a faction. Pen animals on your home map are sped up only while somebody leads them on a rope.
+- A faster colony gets more done, so the game becomes easier.
+
+WHEN A MAP COUNTS AS UNSAFE
+The mod checks every map on its own, every 30 game ticks (half a second at normal speed). These count as a threat:
+- enemies that can still fight, and hostile buildings such as turrets
+- a raid, siege or other hostile group until its last member is down or has left the map, even while it flees
+- sleeping enemies such as dormant mech clusters, and insects far from any hive (one setting each)
+- anyone in a murderous rage, berserk or on a slaughter spree, whatever their faction, and manhunting animals
+Enemies under fog, for example in sealed ruins, are left out until the fog lifts (setting).
+A drafted colonist also stops the speed-up on their map until you undraft them (setting). While the game forces normal speed, for example when a raid arrives, it pauses on all maps.
+Up to one check can pass before a new threat takes effect, and a step that has begun keeps its shorter time.
+
+BUTTON AND KEY
+- The button beside the play settings and the key 5 switch the speed-up off and on. You can change the key in the game's keyboard options.
+- The button is red while the map you look at is not sped up. Its tooltip says why.
+- Once a map is safe, it is sped up again by itself. With the setting "After a fight, wait for me to switch it back on" you decide that yourself.
+
+ADDING AND REMOVING
+You can add the mod to a running game, and you can remove it. The first load without the mod logs two red errors about OOCSpeedBoost.OOCGameComponent; after you save once, they are gone. Always back up your saves first.
+
+WORKS WITH
+Tested with all DLCs and with none, with Giddy-Up 2 - Continued, Vanilla Expanded Framework, Big and Small (Framework, Genes & More) and with a list of more than 300 mods. Out of Combat Move Speed Boost does the same as this mod; use one of them. Not tested: multiplayer. The mod is in English only.
+
+STATUS
+This is a free hobby project, provided as is. We offer no voluntary warranty and make no promise of support, updates or compatibility with future versions. Use it at your own risk and back up your saves first. Nothing here limits liability that cannot be excluded or limited by law, for example for intentional misconduct or gross negligence.
+Known problems: none known.
+
+CREDIT
+The idea comes from Murmur's Out of Combat Move Speed Boost: https://steamcommunity.com/sharedfiles/filedetails/?id=2146654275
+Peacetime Pace began as a private update of that mod. Before publication, all code, text and art that came from it was replaced. Murmur has not reviewed this mod and does not endorse it.
+
+AI USAGE
+Claude Opus 5.5 and 5.6 (Anthropic) and gpt-6.3-astra (OpenAI) wrote the code and the texts. The preview image and the button icon were generated with GPT Image 2.5 Flare (OpenAI) through fal.ai. The maintainer chose the images, decides on features and releases, approves the texts and plays the mod in their own colony.
+
+SOURCE CODE, LICENSE AND SUPPORT
+Source code and full README: https://github.com/presskopf-mods/peacetime-pace
+Bugs, questions and ideas: https://github.com/presskopf-mods/peacetime-pace/issues
+We do not read comments on the Steam Workshop.
+Our own code is 0BSD, everything else we made is CC0 1.0. Using or passing on this mod is also subject to the RimWorld EULA; nobody may charge for it.
+
+Portions of the materials used to create this content/mod are trademarks and/or copyrighted works of Ludeon Studios Inc. All rights reserved by Ludeon. This content/mod is not official and is not endorsed by Ludeon.

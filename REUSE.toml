@@ -1,0 +1,17 @@
+version = 1
+SPDX-PackageName = "Peacetime Pace"
+SPDX-PackageSupplier = "presskopf-mods"
+
+# Our own material only. The game belongs to Ludeon Studios; see "License and rights" in README.md. The last matching entry wins.
+
+# texts, translations, definitions, pictures
+[[annotations]]
+path = "**"
+SPDX-FileCopyrightText = "2026 presskopf-mods"
+SPDX-License-Identifier = "CC0-1.0"
+
+# code, build and checks
+[[annotations]]
+path = ["Source/**", "tools/**", ".gitea/**", ".oeffentlich-ci.toml", "Mod.slnx", "global.json", ".gitignore"]
+SPDX-FileCopyrightText = "2026 presskopf-mods"
+SPDX-License-Identifier = "0BSD"

@@ -1,0 +1,23 @@
+<Project>
+  <!-- Shared build settings (imported by Sdk.props). See BUILDING.md. -->
+  <PropertyGroup>
+    <Deterministic>true</Deterministic>
+    <ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <EnableSourceLink>false</EnableSourceLink>
+    <!-- PathMap separates entries with "," and source from target with "="; both are doubled inside the path. -->
+    <PeacetimeRoot>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..'))</PeacetimeRoot>
+    <PathMap>$(PeacetimeRoot.Replace(',', ',,').Replace('=', '=='))=/_</PathMap>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <MSBuildTreatWarningsAsErrors>true</MSBuildTreatWarningsAsErrors>
+    <!-- .NET analyzers from the SDK (no NuGet package). Rules switched off: CA1051 and CA2211 visible fields and CA1707
+         underscores (settings, saved fields, DefOf classes and patch classes follow the game's and Harmony's conventions),
+         CA1305 culture (the game runs with a fixed English culture), CA1805 explicit defaults (settings show theirs on
+         purpose), CA1834 style. -->
+    <EnableNETAnalyzers>true</EnableNETAnalyzers>
+    <AnalysisLevel>8.0</AnalysisLevel>
+    <AnalysisMode>Recommended</AnalysisMode>
+    <NoWarn>$(NoWarn);CA1051;CA1305;CA1707;CA1805;CA1834;CA2211</NoWarn>
+  </PropertyGroup>
+</Project>
